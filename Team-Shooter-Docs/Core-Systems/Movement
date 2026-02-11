@@ -1,2 +1,305 @@
 # Movement
 
+## Core Movement Philosophy
+
+### Base Movement
+
+**Standard Locomotion:**
+- Walk/Run speeds (per character)
+- Jumping
+- Crouching (if applicable)
+- Sprinting (if applicable)
+
+**Character Variety:**
+- Different movement speeds by role/character
+- Tanks: Slower, more deliberate
+- DPS: Varied (see below)
+- Supports: Medium mobility
+
+### Movement as Character Identity
+
+**From Character Design Notes:**
+**"High mobility vs high burst damage?"** - Core design trade-off
+
+## Movement Archetypes
+
+### High Mobility Characters
+
+**Characteristics:**
+- Fast movement abilities
+- Quick repositioning tools
+- Dashes, blinks, or flight
+- Superior positioning control
+
+**Trade-offs:**
+- Lower burst damage to compensate
+- Less durability
+- Requires good decision-making
+- Higher skill ceiling
+
+**Examples from Inspirations:**
+- Tracer (Overwatch) - Blinks and rewind
+- Genji (Overwatch) - Wall climb and dash
+- Lucio (Overwatch) - Speed boost
+
+**Design Goals:**
+- Outplay potential through movement
+- Reward good positioning and timing
+- Don't feel impossible to hit
+- Clear windows of vulnerability
+
+### High Burst Damage Characters
+
+**Characteristics:**
+- Limited mobility
+- Powerful damage abilities
+- Requires good positioning
+- Less forgiving of mistakes
+
+**Trade-offs:**
+- Can't escape bad positions easily
+- Reliant on team protection
+- Vulnerable to flankers
+- Lower skill floor
+
+**Design Goals:**
+- Reward strategic positioning
+- Powerful when protected by team
+- Clear counters (mobile flankers)
+- Satisfying damage output
+
+## Special Movement Types
+
+### Flying/Floating Characters
+
+**"Flying/floating characters?"** - Open question from brainstorm
+
+**Potential Benefits:**
+- Unique positioning options
+- Access to vertical spaces
+- Interesting sightlines
+- Novel gameplay
+
+**Design Challenges:**
+- Map design complexity (need vertical spaces)
+- Potentially harder to hit
+- Visual clarity when above/below
+- Balance concerns
+
+**Inspirations:**
+- Pharah (Overwatch) - Jet pack flight
+- Echo (Overwatch) - Hovering flight
+
+**Questions to Resolve:**
+- Unlimited flight or limited fuel/duration?
+- Combat penalties while flying?
+- How does it interact with objectives?
+- Ground-based counterplay?
+
+### Ground-Based Mobility
+
+**Dashes and Blinks:**
+- Short-distance instant repositioning
+- Cooldown-based
+- Can be offensive or defensive
+
+**Speed Boosts:**
+- Temporary movement speed increase
+- Self-buff or team-wide (support abilities)
+- Duration-based or toggle
+
+**Parkour/Climbing:**
+- Environmental interaction
+- Wall-running, wall-climbing
+- Creates skill expression through movement
+- Accessibility concerns (high skill floor?)
+
+## Movement in Combat
+
+### Strafing and Dodging
+
+**Importance:**
+- Avoid skillshots and projectiles
+- Outplay opponents
+- Maintain effective range
+
+**Character Variance:**
+- Some characters more mobile while shooting
+- Others must stand still or move slowly
+- Trade-off: mobility while attacking vs damage output
+
+### Disengage and Escape
+
+**Philosophy:**
+- Escaping should be possible but not trivial
+- Overextension should be punishable
+- Team coordination enables retreats
+- Not all characters should have equal escape tools
+
+### Pursuit and Chase
+
+**Engagement Tools:**
+- Gap closers for melee/close-range characters
+- Slows and CC to catch fleeing enemies
+- Speed boosts to pursue
+- Balance chase vs escape
+
+## Movement and Map Interaction
+
+### Fast Rotations
+
+**From Deadlock Inspiration:** "Map size with fast rotations"
+
+**Design Goal:**
+- Maps should allow quick movement between lanes
+- Rotation paths between objectives
+- Strategic positioning maintained
+- But not so fast that positioning doesn't matter
+
+**Implementation:**
+- Movement speed tuning
+- Map layout design (see [Layout.md](../Maps/Layout.md))
+- Potential teleporters or speed zones?
+- Balance travel time vs action time
+
+### Vertical Gameplay
+
+**If flying characters exist:**
+- Maps need vertical space
+- High ground advantages
+- Counterplay from ground positions
+- Vision lines consideration
+
+**Without flying characters:**
+- Platforms and elevated positions
+- Stairs, ramps for access
+- Simpler map design
+
+## Movement Abilities
+
+### Mobility Abilities Types
+
+**Short Cooldown (5-10s):**
+- Minor repositioning
+- Combat mobility
+- Frequent use in fights
+
+**Medium Cooldown (10-20s):**
+- Major repositioning
+- Escape tools
+- Engagement tools
+
+**Long Cooldown (20s+):**
+- Ultimate-level mobility
+- Map-wide teleports
+- Team mobility (group speed boosts)
+
+### Movement in Ability Kits
+
+**High Mobility DPS:**
+- Multiple movement abilities
+- Low cooldowns
+- Compensated with lower damage/health
+
+**Tank Mobility:**
+- Fewer movement tools
+- More impactful when used (engage tools)
+- Team-focused (create space for team to follow)
+
+**Support Mobility:**
+- Defensive/escape focused
+- Team utility (speed boost others)
+- Repositioning to support teammates
+
+## Design Considerations
+
+### Accessibility
+
+**Balance:**
+- Complex movement creates skill expression
+- Overly complex movement gates enjoyment
+- Not all characters should require movement mastery
+
+**From Rainbow Six Siege:** "Very large learning curve" (problem)
+**From CSGO:** Movement is relatively simple
+
+**Our Approach:**
+- Variety of movement complexity across characters
+- Some characters with simple movement (accessible)
+- Some characters with complex movement (high skill ceiling)
+- Players can choose their comfort level
+
+### Feedback and Feel
+
+**Movement Must Feel Good:**
+- Responsive controls
+- Clear acceleration/deceleration
+- Satisfying momentum
+- Audio/visual feedback
+
+**From Marvel Rivals:** "Well done third person gameplay"
+- Movement smoothness matters
+- Camera control
+- Character responsiveness
+
+## Movement and Perspective
+
+### First Person vs Third Person
+
+**Third Person Benefits:**
+- Better spatial awareness
+- See your character (cosmetics matter)
+- Movement feels more impactful
+- Corner peeking awareness
+
+**First Person Benefits:**
+- More immersive
+- Easier to aim precisely
+- Less visual clutter
+- Traditional shooter feel
+
+**Decision Point:** Needs to be determined early
+- Affects character design
+- Affects map design
+- Affects animation requirements
+
+**From Marvel Rivals:** Third person CAN work for hero shooters
+
+## Open Questions
+
+1. **Flying Characters:**
+   - Include flying characters or not?
+   - If yes, how much of the roster?
+   - Map design implications?
+
+2. **Movement Speed Variance:**
+   - How much speed difference between fastest and slowest?
+   - Does role determine base speed?
+   - Or character-by-character basis?
+
+3. **Sprint Mechanic:**
+   - Universal sprint?
+   - Or built into base movement speed?
+   - Combat penalties while sprinting?
+
+4. **Perspective:**
+   - First person or third person?
+   - This fundamentally affects movement design
+
+5. **Vertical Gameplay:**
+   - How much vertical space in maps?
+   - Affects character design (flying, climbing, etc.)
+   - Complexity vs depth
+
+6. **Out-of-Combat Movement:**
+   - Faster movement when not in combat?
+   - Mounted movement (like some MOBAs)?
+   - Or consistent speed always?
+
+## Related Documents
+- [DPS.md](../Characters/DPS.md) - High mobility vs high burst trade-off
+- [Layout.md](../Maps/Layout.md) - Map design for fast rotations
+- [Combat.md](Combat.md) - Movement in combat scenarios
+- [Deadlock.md](../Vision/Inspirations/Deadlock.md) - Fast rotation inspiration
+- [Marvel-Rivals.md](../Vision/Inspirations/Marvel-Rivals.md) - Third person movement reference
+

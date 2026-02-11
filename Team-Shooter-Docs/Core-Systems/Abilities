@@ -1,1 +1,240 @@
 # Abilities
+
+## Design Philosophy
+
+### Simplicity with Depth
+
+**From Brawl Stars:** "Simple abilities and ults"
+- Abilities should be easy to understand at a glance
+- Low complexity in individual ability mechanics
+- Depth comes from combining abilities and team coordination
+- Visual clarity is essential
+
+**From Overwatch:** "Combining Ults and Abilities"
+- Individual abilities are straightforward
+- Satisfaction comes from coordination and combinations
+- Team synergy creates memorable moments
+- Ultimate combos are rewarding
+
+### What to Avoid
+
+**From Overwatch:** "Poorly designed abilities"
+- No gimmicky abilities that prioritize novelty over gameplay
+- Avoid abilities that feel cheap or lack counterplay
+- Balance uniqueness with fairness
+- Test thoroughly before including
+
+## Ability Structure
+
+### Character Ability Kit
+
+**Potential Structure (TBD):**
+- **Primary Fire:** Basic attack (no cooldown)
+- **Ability 1:** Cooldown-based ability
+- **Ability 2:** Cooldown-based ability
+- **Passive:** Always-active trait or bonus
+- **Ultimate:** Charge-based powerful ability
+
+**Design Constraint:**
+- Keep kits simple (3-4 active abilities max)
+- Each ability should have clear purpose and counterplay
+- Abilities should support the character's role identity
+
+### Ultimate Abilities
+
+**Core Mechanic:**
+- Most impactful ability in kit
+- Charges through gameplay (damage, healing, objective play)
+- "Ults are the only way to gain an advantage" (from Overwatch inspiration)
+- Match-defining moments
+
+**Design Goals:**
+- ✅ Satisfying to use
+- ✅ Creates team coordination opportunities
+- ✅ Clear audio/visual telegraphs
+- ✅ Counterplay exists
+
+**What to Avoid:**
+- ❌ Healing ults that are "too broken" (Marvel Rivals problem)
+- ❌ Ultimates with no counterplay
+- ❌ "Press Q to win" scenarios
+- ❌ Ultimates that completely negate successful plays
+
+### Jungle Camp Abilities
+
+**"Different types of camps: tank, healer, damage, mage, and objective"**
+
+**AI Ally Abilities:**
+When teams capture jungle camps, they gain AI allies with abilities:
+
+1. **Tank Camps:**
+   - High durability
+   - Area control or crowd control abilities
+   - Protects team during pushes
+
+2. **Healer Camps:**
+   - Team sustain
+   - Potentially resurrection or shields
+   - Support during extended fights
+
+3. **Damage Camps:**
+   - Consistent DPS output
+   - Focus fire on targets
+   - Adds pressure to team fights
+
+4. **Mage Camps:**
+   - Area damage abilities
+   - Zone control
+   - Burst damage at key moments
+
+5. **Objective Camps:**
+   - Helps capture/control objectives
+   - Maybe accelerates objective progress
+   - Strategic value over combat power
+
+**Balance Consideration:**
+- AI allies should be impactful but not overwhelming
+- Clear visual distinction from player characters
+- Can be killed by enemy team
+- Duration vs permanent (until destroyed)?
+
+## Ability Design Principles
+
+### 1. Readability
+
+**Visual Clarity:**
+- Clear animations and effects
+- Distinct audio cues
+- Obvious telegraphs for dangerous abilities
+- Color coding by threat level?
+
+**Counterplay Information:**
+- Players should understand what's happening to them
+- Death recap shows what killed them
+- Ability descriptions are clear and accurate
+
+### 2. Counterplay
+
+**All abilities must have counterplay:**
+- Positioning counters some abilities
+- Other abilities counter specific abilities
+- Timing windows for outplays
+- Team coordination can overcome individual abilities
+
+**No "unfair" abilities:**
+- Avoid abilities that feel impossible to deal with
+- Balance frustration factor vs power level
+- Test extensively for feels-bad moments
+
+### 3. Role Identity
+
+**Abilities reinforce role:**
+- Tank abilities create space and protect team
+- DPS abilities eliminate enemies efficiently
+- Support abilities enable and sustain team
+
+**Variety within roles:**
+- Not all tanks play the same
+- Not all DPS play the same
+- Not all supports play the same
+
+See [Characters](../Characters/) folder for role-specific design
+
+### 4. Skill Expression
+
+**Multiple skill levels:**
+- Easy to use at basic level
+- High skill ceiling for mastery
+- Mechanical skill (aim, timing)
+- Strategic skill (when to use, who to target)
+- Team coordination skill (combos, setups)
+
+**Balance mechanical vs strategic:**
+- Avoid pure skill-shot focus (CSGO problem)
+- Include abilities with varied skill requirements
+- Not every ability needs to be mechanically intensive
+
+## Ability Types
+
+### Damage Abilities
+- Burst damage (high damage, long cooldown)
+- Sustained damage (moderate damage, short cooldown)
+- Area damage (affects multiple enemies)
+- Execute abilities (bonus damage to low health)
+
+### Utility Abilities
+- Crowd Control (stuns, slows, knockbacks, roots, silences)
+- Mobility (dashes, blinks, movement speed)
+- Vision (reveal enemies, recon, information gathering)
+- Terrain Manipulation (walls, platforms, destruction)
+
+### Defense Abilities
+- Damage Mitigation (armor, damage reduction)
+- Shields (temporary health buffer)
+- Healing (restore lost health)
+- Invulnerability (brief immunity, high cooldown)
+
+### Support Abilities
+- Healing (single target vs area)
+- Damage Amplification (boost ally damage)
+- Movement Buffs (speed boosts for allies)
+- Resurrection (bring back eliminated allies)
+
+## Ability Interactions
+
+### Ability Synergies
+
+**Same Character:**
+- Abilities within a kit should synergize
+- Example: Gap closer + burst damage combo
+- Example: Crowd control + sustained damage
+
+**Different Characters:**
+- **Combining ults is satisfying and strategic**
+- Tank CC + DPS follow-up damage
+- Support buff + DPS ultimate
+- Zone control + team push
+
+### Ability Combinations to Explore
+
+**Potential Combos:**
+- Tank initiates → DPS follows up → Support sustains
+- Support amplifies damage → DPS burst ultimate → Tank protects
+- Crowd control chain → Team focus fire
+- Multiple area ultimates overlap
+
+**Design Goal:** Reward team coordination with powerful, satisfying combos
+
+## Open Questions
+
+1. **Cooldown Management:**
+   - How long are typical cooldowns?
+   - Can cooldowns be reduced through items/talents?
+   - Cooldown on death or persist?
+
+2. **Ultimate Charge:**
+   - Charge rate from different actions?
+   - Partial retention on death or full loss?
+   - Carry between rounds or reset?
+
+3. **Ability Evolution:**
+   - Do abilities get stronger throughout match?
+   - Or remain static power level?
+   - Round-based progression vs no progression?
+
+4. **Unique Mechanics:**
+   - How unique should character abilities be?
+   - Risk of overcomplexity vs boring sameness
+   - Learning curve considerations
+
+5. **Ability Depth:**
+   - How many abilities per character (3-5?)?
+   - More abilities = more complexity
+   - Fewer abilities = easier to learn, less variety
+
+## Related Documents
+- [Combat.md](Combat.md) - How abilities fit into combat flow
+- [Economy.md](Economy.md) - Ultimate charge as primary economy
+- [Characters](../Characters/) - Role-specific ability design
+- [Overwatch.md](../Vision/Inspirations/Overwatch.md) - Combining abilities lesson
+- [Brawl-Stars.md](../Vision/Inspirations/Brawl-Stars.md) - Simplicity lesson
