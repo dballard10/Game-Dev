@@ -32,6 +32,7 @@
 - **Primary Fire:** Basic attack (no cooldown)
 - **Ability 1:** Cooldown-based ability
 - **Ability 2:** Cooldown-based ability
+- **Ability 3:** Cooldown-based ability
 - **Passive:** Always-active trait or bonus
 - **Ultimate:** Charge-based powerful ability
 
@@ -39,6 +40,11 @@
 - Keep kits simple (3-4 active abilities max)
 - Each ability should have clear purpose and counterplay
 - Abilities should support the character's role identity
+
+**Combining Abilities**
+- An idea is to add cobinations between characters
+- Someone can use a flame ability and another can use a tornado ability and when they collide you get a flame tornado thaty deals more damage as an AoE
+- Hard part would be balancing this, adding a lot of depth and variety between characters and animations for the combination.
 
 ### Ultimate Abilities
 
